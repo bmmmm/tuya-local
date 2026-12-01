@@ -1,6 +1,6 @@
 name: Purifying dehumidifier
 products:
-  - id: xxxxxxxxxxxxxxxx
+  - id: q6mia4d88lv9xrp2
     manufacturer: Pro Breeze
     model: AeraDry 25L
 entities:
@@ -196,13 +196,25 @@ entities:
             value: true
           - value: false
   - entity: binary_sensor
+    name: Replace filter
     class: problem
     category: diagnostic
     dps:
       - id: 19
         name: sensor
         type: bitfield
-        mask: "7C"
+        mapping:
+          - dps_val: 64
+            value: true
+          - value: false
+  - entity: binary_sensor
+    class: problem
+    category: diagnostic
+    dps:
+      - id: 19
+        name: sensor
+        type: bitfield
+        mask: "3C"
         mapping:
           - dps_val: 0
             value: false
