@@ -59,6 +59,9 @@ entities:
           - dps_val: Purify_Auto
             value: null
             hidden: true
+          - dps_val: Purify_Night
+            value: null
+            hidden: true
       - id: 8
         name: oscillate
         type: boolean
@@ -168,6 +171,21 @@ entities:
         mapping:
           - dps_val: 1
             value: true
+          - dps_val: 3
+            value: true
+          - value: false
+  - entity: binary_sensor
+    translation_key: defrost
+    category: diagnostic
+    dps:
+      - id: 19
+        name: sensor
+        type: bitfield
+        mapping:
+          - dps_val: 2
+            value: true
+          - dps_val: 3
+            value: true
           - value: false
   - entity: binary_sensor
     class: problem
@@ -181,9 +199,22 @@ entities:
             value: false
           - dps_val: 1
             value: false
+          - dps_val: 2
+            value: false
+          - dps_val: 3
+            value: false
           - dps_val: null
             value: false
           - value: true
       - id: 19
         name: fault_code
         type: bitfield
+  - entity: sensor
+    name: Filter usage
+    class: duration
+    category: diagnostic
+    dps:
+      - id: 23
+        name: sensor
+        type: integer
+        unit: h
