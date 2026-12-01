@@ -599,7 +599,6 @@
 - NWT WDH-02EM and WDH-10EN dehumidifiers
 - Point PODH20 dehumidifier
 - Pro Breeze 30L, D-23, D-18W dehumidifiers
-- Pro Breeze AeraDry 25L purifying dehumidifier
 - Qlima D720, D812, D820A dehumidifiers
 - Rohnson R-9530 dehumidifier
 - Sefaul Q8 dehumidifier
