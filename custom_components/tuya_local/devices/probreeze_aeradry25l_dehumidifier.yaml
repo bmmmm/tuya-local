@@ -3,6 +3,7 @@ products:
   - id: q6mia4d88lv9xrp2
     manufacturer: Pro Breeze
     model: AeraDry 25L
+    model_id: PB-D-33
 entities:
   - entity: humidifier
     class: dehumidifier
