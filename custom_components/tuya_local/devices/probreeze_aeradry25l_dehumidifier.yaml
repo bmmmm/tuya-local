@@ -83,10 +83,22 @@ entities:
         class: measurement
   - entity: sensor
     translation_key: air_quality
+    class: enum
     dps:
       - id: 33
         name: sensor
         type: string
+        mapping:
+          - dps_val: very_great
+            value: excellent
+          - dps_val: great
+            value: good
+          - dps_val: good
+            value: moderate
+          - dps_val: bad
+            value: poor
+          - dps_val: very_bad
+            value: severe
   - entity: lock
     translation_key: child_lock
     category: config
